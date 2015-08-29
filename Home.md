@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Wiki containing useful info.
